@@ -5,13 +5,13 @@
 class Lyngbak < Formula
   desc "Command-line client for the Lyngbak platform"
   homepage "https://lyngbak.com"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.4.0/lyngbak_0.4.0_darwin_amd64.tar.gz"
-      sha256 "d732c2968c6eb8b84b7d1512fb5bfb2819fe79ea07243f2516b06075369005b0"
+      url "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.5.0/lyngbak_0.5.0_darwin_amd64.tar.gz"
+      sha256 "acc994d6eb71df3f0d9b9329f1fc9635a0595627b60ce18f27aa17feb820852a"
 
       define_method(:install) do
         bin.install "lyngbak"
@@ -19,8 +19,8 @@ class Lyngbak < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.4.0/lyngbak_0.4.0_darwin_arm64.tar.gz"
-      sha256 "3691572d1dc5d7093df376d93aaeca28ae4c860b119a7a3725a146b4cde9e9c4"
+      url "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.5.0/lyngbak_0.5.0_darwin_arm64.tar.gz"
+      sha256 "a84a0333aab43cc1101b5763b9c1f9898bd891e35059af7fc4506f4d49ce9222"
 
       define_method(:install) do
         bin.install "lyngbak"
@@ -31,16 +31,16 @@ class Lyngbak < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.4.0/lyngbak_0.4.0_linux_amd64.tar.gz"
-      sha256 "7dc7f1e278cc738a2ec4d62792f875b473d08f7965b74ee808142f33bdb6fc86"
+      url "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.5.0/lyngbak_0.5.0_linux_amd64.tar.gz"
+      sha256 "db093f304da62124b8707c9bda699524bf779b957e67ceec2854b7d612468c88"
       define_method(:install) do
         bin.install "lyngbak"
         generate_completions_from_executable(bin/"lyngbak", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.4.0/lyngbak_0.4.0_linux_arm64.tar.gz"
-      sha256 "7bff0de38dc0238677bbd07d3e45bbee31e2a52604e42fa3c81afe314c531ac6"
+      url "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.5.0/lyngbak_0.5.0_linux_arm64.tar.gz"
+      sha256 "7a69794eb708ceaac7acf690eebb2d982d99575a2af9623563a75a4e6e3086cf"
       define_method(:install) do
         bin.install "lyngbak"
         generate_completions_from_executable(bin/"lyngbak", "completion")
